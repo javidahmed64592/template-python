@@ -28,16 +28,16 @@ dev = [
     "pip-audit>=2.10.1",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.17.7",
-    "ty>=1.4.0",
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
     "uv-align>=0.2.1",
     "validate-pyproject>=0.27",
 ]
 docs = [
     "furo>=2025.12.19",
-    "linkify-it-py>=2.2.1",
+    "linkify-it-py>=2.2.3",
     "sphinx>=9.2.0",
-    "sphinx-autodoc-typehints>=3.17.12",
+    "sphinx-autodoc-typehints>=3.17.13",
     "sphinx-substitution-extensions>=2026.12.12",
 ]
 
